@@ -66,5 +66,5 @@ This project shows how data analysis can improve:
 ---
 
 ## 👤 Author
-**Piyoosh Krishna**  
+**Piyoosh Krishna M**  
 Aspiring Artificial Intelligence Enthusiast
